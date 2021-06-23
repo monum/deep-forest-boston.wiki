@@ -19,7 +19,7 @@ The ideal outcome would be
 
 ## Timeline
 ### Community Bonding Period: 
-17th May - 7th June 
+**17th May - 7th June** 
 
 * Mentors setup initial video call for primary discussion and explained me about Organization, their current work and my tasks during Community Bonding Period.
 * Joined Monum Slack Workspace created by mentors which we will be used as a mode of communication over the GSoC 2021 period.
