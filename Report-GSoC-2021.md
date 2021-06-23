@@ -23,5 +23,12 @@ The ideal outcome would be
 
 * Mentors setup initial video call for primary discussion and explained me about Organization, their current work and my tasks during Community Bonding Period.
 * Joined Monum Slack Workspace created by mentors which we will be used as a mode of communication over the GSoC 2021 period.
+* Gone through [documentation](https://deepforest.readthedocs.io/en/latest/) part of DeepForest. 
+* Successfully installed DeepForest Library locally with Anaconda and tried to run the algorithm on the sample image provided.
+* I tried to install DeepForest Tensorflow version on Google Colab but got one error listed [here](https://github.com/weecology/DeepForest/issues/192) hence installed Pytorch version and it successfully got installed. I successfully run model on sample image provided in Google Colab as well.
+* Mentors added me to the new forked branch of DeepForest on Github.
 
+### Coding Period: 
+**Research and Development Week 1 to Week 3(7th June - 27th June):**
+* 
  
