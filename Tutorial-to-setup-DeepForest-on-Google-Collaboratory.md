@@ -5,3 +5,8 @@ Let's Start :
 
 Step 1: To start working with Colab you first need to log in to your Google account and then follow this [link ](https://colab.research.google.com).
 
+<img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/1.JPG" width="800" height="400">
+
+Click on New Notebook, and New Notebook will be created. Another way to create New Notebook is to go to your [google drive](https://drive.google.com/drive/my-drive) and then click on “new”.
+
+
