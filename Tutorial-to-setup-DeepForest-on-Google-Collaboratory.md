@@ -3,10 +3,31 @@ You can create notebooks in Colab, upload notebooks, store notebooks, share note
 
 Let's Start :
 
-Step 1: To start working with Colab you first need to log in to your Google account and then follow this [link ](https://colab.research.google.com).
+**Step 1**: To start working with Colab you first need to log in to your Google account and then follow this [link ](https://colab.research.google.com).
 
 <img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/1.JPG" width="800" height="400">
 
 Click on New Notebook, and New Notebook will be created. Another way to create New Notebook is to go to your [google drive](https://drive.google.com/drive/my-drive) and then click on “new”.
 
+<img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/2.JPG" width="800" height="400">
+
+You can rename your notebook by clicking on the name of the notebook and changing it or by dropping the “File” menu down to “Rename.”
+
+<img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/3.JPG" width="800" height="400">
+
+**Step 2**: Setup GPU for running DeepForest:
+As DeepForest library requires to be run on GPU we need to select it on our Colab Notebook. Go to the “runtime” dropdown menu, selecting “change runtime type” and choose GPU in the hardware accelerator drop-down menu. 
+
+<img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/4.JPG" width="800" height="400">
+
+**Step 3**: Mount your Google Drive:
+Write below lines and run the lines by clicking on the button as shown in below figure, you will successfully be able to connect Google Drive with notebook. We can easily store data in Google Drive and use that whenever needed. To run the cell   “Cmd/Ctrl+Enter” command can also be used.
+ 
+
+**Code :** 
+
+from google.colab import drive
+drive.mount('/content/gdrive')
+
+<img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/5.JPG" width="800" height="400">
 
