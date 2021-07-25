@@ -31,3 +31,14 @@ drive.mount('/content/gdrive')
 
 <img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/5.JPG" width="800" height="400">
 
+Now let's code to set up DeepForest:
+
+Link for Notebook: [Link ](https://colab.research.google.com/drive/1UEeiMHJLMTQMp6pQFpyPVNeke2JJdy1I?usp=sharing=)
+
+Go to this link. You will get a Notebook created by me to implement DeepForest on custom images. You need to create a copy of this notebook and run every cell, line by line.
+To create copy of given notebook :
+
+<img src="https://github.com/monum/deep-forest-boston/blob/314218078b8e76a2e5661d795f6e7b057fec0943/Images/6.JPG" width="800" height="400">
+
+
+
