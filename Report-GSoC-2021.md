@@ -1,6 +1,6 @@
 # Urban Tree Canopy Detection Using Satellite and Aerial Imagery
 <p align="left">
-<img src="https://github.com/monum/deep-forest-boston/blob/main/logo.png" width="300" height="100">
+<img src="https://github.com/monum/deep-forest-boston/blob/fab9dc946f023fbd5e0330a8fb68a96a9c8993e7/Images/logo.png" width="300" height="100">
 </p>
 
 ## Google Summer of Code 2021
