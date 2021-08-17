@@ -19,5 +19,9 @@ We ran our DeepForest Model over different patch sizes. A detailed notebook can 
 <img src="https://github.com/monum/deep-forest-boston/blob/fda69664490e33d008b31617bc4d96311d4417fa/Images/300px.JPG" width="400" height="300">
 
 
+So you can clearly see that bounding boxes when patch_size = 300px, we are getting better predictions for this particular image.
 
+According to DeepForest Literature, users are requested to try out a variety of patch sizes. For 0.1m data, 400-800px per window is appropriate, but it will depend on the density of tree plots. For coarser-resolution tiles, >800px patch sizes have been effective.
+
+For Our Boston-specific data we used patch_size of 3000px. We tried out multiple options and finally settle down to this 3000px patch size. 
 
