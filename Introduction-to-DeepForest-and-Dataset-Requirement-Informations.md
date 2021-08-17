@@ -25,3 +25,7 @@ According to DeepForest Literature, users are requested to try out a variety of 
 
 For Our Boston-specific data we used patch_size of 3000px. We tried out multiple options and finally settle down to this 3000px patch size. 
 
+Mainly this patch size will play a role when you want to train the model for your custom dataset. In that case, you need to split your original image into the required patch size and then make annotations and then you will train your model. 
+
+I already made Python code that will split original data into the required patch sizes. You can find my implementation [here](https://github.com/monum/deep-forest-boston/blob/838d004b9c530e527a0777b9ac31ea72c3e5607c/Github_of_gdal_split_save_tiles_creator.ipynb).
+
