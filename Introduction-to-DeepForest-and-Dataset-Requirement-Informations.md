@@ -4,3 +4,5 @@
 
 ### Dataset Requirement:
 
+1) For DeepForest to detect canopies Very High-Resolution Aerial Imagery is required. We used data that is related to Boston specific and having Ground Truth Resolution of 5cm Geotiff images.
+2) Large tiles covering wide geographic extents cannot fit into memory during prediction and would yield poor results due to the density of bounding boxes. Often provided as geospatial .tif files, remote sensing data is best suited for the predict_tile(in-built function of DeepForest) function, which splits the tile into overlapping windows, performs prediction on each of the windows, and then reassembles the resulting annotations.
