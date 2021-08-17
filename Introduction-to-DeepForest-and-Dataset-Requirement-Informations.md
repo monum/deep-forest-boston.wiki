@@ -7,7 +7,7 @@
 1) For DeepForest to detect canopies Very High-Resolution Aerial Imagery is required. We used data that is related to Boston specific and having Ground Truth Resolution of 5cm Geotiff images.
 2) Large tiles covering wide geographic extents cannot fit into memory during prediction and would yield poor results due to the density of bounding boxes. Often provided as geospatial .tif files, remote sensing data is best suited for the predict_tile(in-built function of DeepForest) function, which splits the tile into overlapping windows, performs prediction on each of the windows, and then reassembles the resulting annotations.
 Let's see the following interpretation:
-We ran our DeepForest Model over different patch sizes. A detailed notebook can be found here. 
+We ran our DeepForest Model over different patch sizes. A detailed notebook can be found [here](https://github.com/monum/deep-forest-boston/blob/838d004b9c530e527a0777b9ac31ea72c3e5607c/DeepForest_PatchComparision.ipynb). 
 
 > Result when patch size = 900px
 <img src="https://github.com/monum/deep-forest-boston/blob/fda69664490e33d008b31617bc4d96311d4417fa/Images/900px.JPG" width="400" height="300">
