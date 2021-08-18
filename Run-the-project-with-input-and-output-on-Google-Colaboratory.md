@@ -35,7 +35,7 @@ We were provided with Boston-specific Geotiff images (over 22k * 22k pixels). We
 The below image shows the result which is visible on the colab file.
 
 <img src="https://github.com/monum/deep-forest-boston/blob/094ef7c16e7ab98a5b5540344341874983b105ac/Images/Final_output.JPG
-" width="550" height="400">
+" width="600" height="400">
 
 Detailed implementation can be found in this [Google Colaboratory file](https://github.com/monum/deep-forest-boston/blob/main/Jupyter_Notebooks/DeepForest_single_Github_visualization_code.ipynb). (use this Colab file only when you are Geotiff file as input) 
 
