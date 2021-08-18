@@ -2,4 +2,17 @@ DeepForest documentation discusses how we can improve our predictions by trainin
 
 The prebuilt models will always be improved by adding data from the target area. We envision that for the majority of scientific applications at least some fine-tuning of the prebuilt model will be worthwhile. 
 
-For training, we need to have training data. To make training data we need to make annotations and need to provide annotation data in CSV format or suitable format. The below image depicts our CSV format for training data.
+For training, we need to have training data. To make training data we need to make annotations and need to provide annotation data in CSV format or suitable format. **The below image depicts our CSV format for training data.**
+
+<img src="https://github.com/monum/deep-forest-boston/blob/52031eca59273014613db2d56dcaac992ad3fe7f/Images/format_training.JPG" width="450" height="150">
+
+There are various ways to make annotations. We can use tools available such as [ReactLabel](https://rectlabel.com/). (Supported on Mac OS)
+
+But ultimately our training model needs data in the above CSV Format only. **We utilized [QGIS](https://www.qgis.org/en/site/) for preparing annotations.**
+
+As the original data, we used here for training is in a very large size(number of pixels is 21120 * 21120). So preparing annotations for a large image would be a bit tough. So we used the tiles of 3000 * 3000 obtained after splitting the original tiles. We make annotations using QGIS on these smaller 3000 * 3000 tiles. 
+
+**Python code implementation about how to make tiles of 3000 * 3000 original large tiles can be found in [Google Colaboratory Notebook](https://github.com/monum/deep-forest-boston/blob/838d004b9c530e527a0777b9ac31ea72c3e5607c/Github_of_gdal_split_save_tiles_creator.ipynb).** Initially, we hand-annotated the tree canopies and used the shapefiles to generate CSV.
+
+**The tutorial to make annotations using QGIS can be found [here](https://github.com/monum/deep-forest-boston/blob/52031eca59273014613db2d56dcaac992ad3fe7f/Qgis_Tutorials/QgisTutorial_1.pdf).**
+
