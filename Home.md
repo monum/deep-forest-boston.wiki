@@ -4,7 +4,7 @@ Welcome to the deep-forest-boston wiki!
 
 ### [2. Set up DeepForest project on Google Colaboratory](https://github.com/monum/deep-forest-boston/wiki/Tutorial-to-setup-DeepForest-on-Google-Collaboratory)
 
-### 3. Run the project with input and output on Google Colaboratory
+### [3. Run the project with input and output on Google Colaboratory](https://github.com/monum/deep-forest-boston/wiki/Run-the-project-with-input-and-output-on-Google-Colaboratory)
 
 ### 4. Training the model in QGIS (Optional)
 
