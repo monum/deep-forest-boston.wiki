@@ -16,3 +16,5 @@ As the original data, we used here for training is in a very large size(number o
 
 **The tutorial to make annotations using QGIS can be found [here](https://github.com/monum/deep-forest-boston/blob/52031eca59273014613db2d56dcaac992ad3fe7f/Qgis_Tutorials/QgisTutorial_1.pdf).**
 
+Making so many annotations takes a lot of time, hence we tried to use an alternate option. We ran the original DeepForest Model on our tiles and obtained predictions from it. Deepforest allows export predictions in CSV format. We converted those CSV annotations to shapefiles format so that we can visualize it in Qgis and make modifications to it. The shapefile obtained from the predictions of Deepforest may miss some tree canopies and sometimes may label non-trees as tree. So we need to modify the shapefile to accommodate the missed canopies and remove wrong predictions.    
+
