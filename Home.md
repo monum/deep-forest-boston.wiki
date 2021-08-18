@@ -1,6 +1,6 @@
 Welcome to the deep-forest-boston wiki!
 
-### [1. Introduction to DeepForest and Dataset Requirement](https://github.com/monum/deep-forest-boston/wiki/Introduction-to-DeepForest-and-Data-Requirements)
+### [1. Introduction to DeepForest and Dataset Requirements](https://github.com/monum/deep-forest-boston/wiki/Introduction-to-DeepForest-and-Data-Requirements)
 
 ### [2. Set up DeepForest project on Google Colaboratory](https://github.com/monum/deep-forest-boston/wiki/Tutorial-to-setup-DeepForest-on-Google-Collaboratory)
 
