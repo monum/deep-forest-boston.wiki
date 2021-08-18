@@ -1,1 +1,44 @@
-QBAHD
+We ran the original model of DeepForest (Without training on Boston-specific data) and tried to interpret results. 
+
+Some of the observations were reported here:
+
+1. Original model gives many False Positive Predictions.
+
+
+<img src="https://github.com/monum/deep-forest-boston/blob/0352a42746d98d9750899680ed4d4bfe8c694c33/Images/original%20model%20op_falsePositive.png" width="450" height="400">
+
+
+2. Model Missed so many Genuine Tree Canopies:
+
+
+<img src="https://github.com/monum/deep-forest-boston/blob/0352a42746d98d9750899680ed4d4bfe8c694c33/Images/original%20model%20op_missedcanopies.png" width="450" height="400">
+
+
+So training on a Boston-specific dataset is very important to improve the results and to get accurate and correct Tree Canopies.
+
+According to DeepForest Literature,The prebuilt models will always be improved by adding data from the target area. In our work, we have found that the worth of carefully chosen hand-annotation on Boston specific dataset can yield enormous improvements in predictions. We envision that for the majority of scientific applications at least some fine-tuning of the prebuilt model will be worthwhile.
+
+Details about how we did custom training on the Boston-specific dataset can be found here. 
+
+After training our custom model on Boston specific dataset we saved the model weights and which can be used for the prediction of canopies for our areas. Drive Link for the trained model can be found [here](https://drive.google.com/file/d/17DXncakyFgt8BmshS62XGvheidnh2wmD/view?usp=sharing).
+
+Predictions from trained model: 
+
+<img src="https://github.com/monum/deep-forest-boston/blob/0352a42746d98d9750899680ed4d4bfe8c694c33/Images/Trained%20model%20predictions.png" width="450" height="400">
+
+As you can see here predictions are improved a lot and it is not giving any false predictions also it detected much better canopies compared to the original model. 
+
+If your input image is png/jpg file you can refer to this [Google Colaboratory Notebook](https://github.com/monum/deep-forest-boston/blob/bed373f1fd611402549fa83f58dd47d3e000af33/Jupyter_Notebooks/Github_Single_colab_without_tiff.ipynb). 
+
+We created a single colab file which can be found here, it just requires the path of the image file on which we need to get predictions. After that 
+ and a path to save splitted smaller tiles. At the end, it shows the tree count on the smaller splitted tiles for the whole region on a map as popup. A threshold can be used to decide whether we need to plant trees in the area or not. The below image shows the result which is visible on the colab file.
+
+
+
+
+
+
+
+
+
+
