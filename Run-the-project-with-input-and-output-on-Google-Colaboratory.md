@@ -22,7 +22,7 @@ So training on a Boston-specific dataset is very important to improve the result
 
 According to DeepForest Literature, the prebuilt model will always improve by adding data from the target area. Our work found that the worth of carefully chosen hand-annotation on Boston specific dataset can yield enormous improvements in predictions. We envision that at least some fine-tuning of the prebuilt model for the majority of scientific applications will be worthwhile.
 
-Details about how we did custom training on the Boston-specific dataset can be found here. 
+**Details about how we did custom training on the Boston-specific dataset can be found [here](https://github.com/monum/deep-forest-boston/wiki/Details-about-Training-the-model-with-the-help-of-annotation-from-QGIS-(Optional)).** 
 
 After training our custom model on Boston specific dataset, we saved the model weights, which can be used to predict canopies for our areas. **Drive Link for the trained model can be found [here](https://drive.google.com/file/d/17DXncakyFgt8BmshS62XGvheidnh2wmD/view?usp=sharing).**
 
