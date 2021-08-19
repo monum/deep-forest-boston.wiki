@@ -19,3 +19,5 @@ As the original data, we used here for training is in a very large size(number o
 Making so many annotations takes a lot of time, hence we tried to use an alternate option. We ran the original DeepForest Model on our tiles and obtained predictions from it. DeepForest allows export predictions in CSV format. We converted those CSV annotations to shapefiles format so that we can visualize it in Qgis and make modifications to it. The shapefile obtained from the predictions of Deepforest may miss some tree canopies and sometimes may label non-trees as tree. So we need to modify the shapefile to accommodate the missed canopies and remove wrong predictions.   
  
 **CSV to Shapefile conversion code can be found in this [Google Colaboratory Notebook](https://github.com/monum/deep-forest-boston/blob/ed626d008d63e676facb56da6a6ee43f41cfac9a/Jupyter_Notebooks/CSV_To_Shapefiles_code.ipynb). ( converts the bounding boxes predicted to a shapefile )**
+
+Detailed Tutorial to modify shapefiles can be found [here](https://github.com/monum/deep-forest-boston/blob/713f907606266ae0e7b94364c64aa8de79e3b107/Qgis_Tutorials/QgisTutorial_2.pdf).
