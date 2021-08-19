@@ -1,14 +1,14 @@
-We ran the original model of DeepForest (Without training on Boston-specific data) and tried to interpret results. 
+We ran the original model of DeepForest (without training on Boston-specific data) and tried to interpret results. 
 
 **Some of the observations are reported here:**
 
-1. Original model gives many False Positive Predictions.
+1. Original model gives many **false-positive predictions**.
 
 
 <img src="https://github.com/monum/deep-forest-boston/blob/0352a42746d98d9750899680ed4d4bfe8c694c33/Images/original%20model%20op_falsePositive.png" width="450" height="400">
 
 
-2. Model Misses many Genuine Tree Canopies:
+2. The model misses many genuine tree crowns:
 
 
 <img src="https://github.com/monum/deep-forest-boston/blob/0352a42746d98d9750899680ed4d4bfe8c694c33/Images/original%20model%20op_missedcanopies.png" width="450" height="400">
