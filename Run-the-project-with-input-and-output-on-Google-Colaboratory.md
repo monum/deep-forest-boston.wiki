@@ -34,7 +34,7 @@ As you can see here predictions are improved a lot and it is not giving any fals
 
 **If your input image is png/jpg file you can refer to this [Google Colaboratory Notebook](https://github.com/monum/deep-forest-boston/blob/bed373f1fd611402549fa83f58dd47d3e000af33/Jupyter_Notebooks/Github_Single_colab_without_tiff.ipynb).**
 
-We were provided with Boston-specific Geotiff images (over 22k * 22k pixels). We created a single colab file, it just requires the path to the TIFF file on which we need to get predictions and a path to save splitted smaller tiles. At the end, it shows the tree count on the smaller splitted tiles for the whole region on a map as a popup. A threshold can be used to decide whether we need to plant trees in the area or not. 
+We were provided with Boston-specific Geotiff images (over 22k * 22k pixels). We created a single colab file; it just requires the path to the TIFF file on which we need to get predictions and a path to save smaller tiles of the original image. Ultimately, it shows the tree count on the smaller splitted tiles for the whole region on a map as a popup. A threshold can be used to decide whether we need to plant trees in the area or not. 
 
 The below image shows the result which is visible on the colab file.
 
