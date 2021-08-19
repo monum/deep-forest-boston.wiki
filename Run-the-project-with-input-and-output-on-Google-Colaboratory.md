@@ -41,7 +41,7 @@ The below image shows the result which is visible on the colab file.
 <img src="https://github.com/monum/deep-forest-boston/blob/094ef7c16e7ab98a5b5540344341874983b105ac/Images/Final_output.JPG
 " width="600" height="400">
 
-**Detailed implementation can be found in this [Google Colaboratory file](https://github.com/monum/deep-forest-boston/blob/main/Jupyter_Notebooks/DeepForest_single_Github_visualization_code.ipynb). (use this Colab file only when you are using Geotiff file as input)**
+**Detailed implementation can be found in this [Google Colaboratory file](https://github.com/monum/deep-forest-boston/blob/main/Jupyter_Notebooks/DeepForest_single_Github_visualization_code.ipynb). (Only use this Colab file when you are using a Geotiff file as input.)**
 
 
 
