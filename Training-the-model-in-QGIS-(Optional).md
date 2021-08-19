@@ -20,4 +20,10 @@ Making so many annotations takes a lot of time, hence we tried to use an alterna
  
 **CSV to Shapefile conversion code can be found in this [Google Colaboratory Notebook](https://github.com/monum/deep-forest-boston/blob/ed626d008d63e676facb56da6a6ee43f41cfac9a/Jupyter_Notebooks/CSV_To_Shapefiles_code.ipynb). ( converts the bounding boxes predicted to a shapefile )**
 
-Detailed Tutorial to modify shapefiles can be found [here](https://github.com/monum/deep-forest-boston/blob/713f907606266ae0e7b94364c64aa8de79e3b107/Qgis_Tutorials/QgisTutorial_2.pdf).
+**Detailed Tutorial to modify shapefiles can be found [here](https://github.com/monum/deep-forest-boston/blob/713f907606266ae0e7b94364c64aa8de79e3b107/Qgis_Tutorials/QgisTutorial_2.pdf).**
+
+We tried to make annotations on every single tile of 3000 * 3000 from the original 22k * 22k tile by above procedure mentioned. We saved every tile and corresponding annotations in one folder which we will use for training.
+
+After modifying the shapefiles as obtained by the predictions of model, we merge the individual shapefiles to get a shapefile for full sized image. We then use the shapefiles for the full tile to get annotations from the shapefile to train our custom model.
+
+**Training DeepForest on Boston specific dataset with shape files can be found in this [Google Colaboratory Notebook ](Jupyter_Notebooks/Github_Training_on_custom_dataset.ipynb).**
