@@ -27,3 +27,10 @@ We tried to make annotations on every single tile of 3000 * 3000 from the origin
 After modifying the shapefiles as obtained by the predictions of model, we merge the individual shapefiles to get a shapefile for full sized image. We then use the shapefiles for the full tile to get annotations from the shapefile to train our custom model.
 
 **Training DeepForest on Boston specific dataset with shape files can be found in this [Google Colaboratory Notebook ](Jupyter_Notebooks/Github_Training_on_custom_dataset.ipynb).**
+
+**After this step you can estimate accuracy in terms of Precision and Recall by method mentioned in DeepForest and can be found [here](https://deepforest.readthedocs.io/en/latest/Evaluation.html).**
+
+After training our custom model on Boston specific dataset we saved the model weights and which can be used for the prediction of canopies for our areas in the future. 
+
+**Boston-specific trained model weights can be found [here.](https://drive.google.com/file/d/17DXncakyFgt8BmshS62XGvheidnh2wmD/view?usp=sharing)**
+
