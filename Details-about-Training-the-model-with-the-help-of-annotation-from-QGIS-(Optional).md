@@ -4,7 +4,7 @@ The prebuilt models will perform better by adding data from the target area. We 
 
 For training, we need to have training data. To make training data we need to make annotations and need to provide annotation data in CSV format or suitable format. **The below image depicts our CSV format for training data.**
 
-<img src="https://github.com/monum/deep-forest-boston/blob/52031eca59273014613db2d56dcaac992ad3fe7f/Images/format_training.JPG" width="450" height="150">
+<img src="https://github.com/monum/deep-forest-boston/blob/f8512f6ff7b924ebf4e9cfce014a9be8028a5efc/Images/format_training.JPG" width="550" height="150">
 
 There are various ways to make annotations. We can use tools available such as [ReactLabel](https://rectlabel.com/). (Supported on Mac OS)
 
