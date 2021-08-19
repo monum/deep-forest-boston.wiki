@@ -6,4 +6,4 @@ Welcome to the deep-forest-boston wiki!
 
 ### [3. Run the project with input and output on Google Colaboratory](https://github.com/monum/deep-forest-boston/wiki/Run-the-project-with-input-and-output-on-Google-Colaboratory)
 
-### [4. Details about Training the model with the help of annotation from QGIS (Optional)](https://github.com/monum/deep-forest-boston/wiki/Training-the-model-in-QGIS-(Optional))
+### [4. Details about Training the model with the help of annotation from QGIS (Optional)](https://github.com/monum/deep-forest-boston/wiki/Details-about-Training-the-model-with-the-help-of-annotation-from-QGIS-(Optional))
