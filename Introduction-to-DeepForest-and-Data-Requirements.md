@@ -25,7 +25,7 @@ So you can clearly see that bounding boxes when patch_size = 300px, we are getti
 
 According to DeepForest Literature, users are requested to try out a variety of patch sizes. For 0.1m data, 400-800px per window is appropriate, but it will depend on the density of tree plots. For coarser-resolution tiles, >800px patch sizes have been effective.
 
-For Our Boston-specific data we used patch_size of 3000px. We tried out multiple options and finally settle down to this 3000px patch size as it is giving better predictions compared to the rest of other patch sizes. 
+For our Boston-specific data we used patch_size of 3000px. We tried out multiple options and finally settle down to this 3000px patch size as it is giving better predictions compared to the rest of other patch sizes. 
 
 Mainly this patch size will play a role when you want to train the model for your custom dataset. In that case, you need to split your original image into the required patch size and then make annotations and then you will train your model. 
 
